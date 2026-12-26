@@ -80,7 +80,7 @@ Informatics graduate targeting **SOC Analyst L1** (blue team). Hands-on with phi
     <td colspan="2" width="100%" align="center">
       <h3 align="center">soc-labs</h3>
       <p align="center">
-        <a href="https://github.com/Radhdyt/soc-labs" title="soc-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Radhdyt/Radhdyt/main/profile/pin-soclabs-dark.svg?v=2"><img src="https://raw.githubusercontent.com/Radhdyt/Radhdyt/main/profile/pin-soclabs-light.svg?v=2" width="70%" alt="soc-labs"></picture></a>
+        <a href="https://github.com/Radhdyt/soc-labs" title="soc-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Radhdyt/Radhdyt/1bebbdeb8a885740a5b0290346c800b0cc11635a/profile/pin-soclabs-dark.svg"><img src="https://raw.githubusercontent.com/Radhdyt/Radhdyt/1bebbdeb8a885740a5b0290346c800b0cc11635a/profile/pin-soclabs-light.svg" width="70%" alt="soc-labs"></picture></a>
         <br><sub>SOC Simulator &amp; CyberDefenders writeups &middot; phishing triage, log and PCAP analysis</sub>
       </p>
     </td>
