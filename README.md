@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=700&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=Raditya+Hidayat;Test.+Break.+Fix.;QA+Automation+%26+Backend">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=700&color=1F6FEB&center=true&vCenter=true&width=600&height=50&lines=Raditya+Hidayat;Test.+Break.+Fix.;QA+Automation+%26+Backend" alt="Raditya Hidayat">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=700&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=Raditya+Hidayat;SOC+Analyst+L1+%7C+Blue+Team;Phishing+Triage+%26+Log+Analysis">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=700&color=1F6FEB&center=true&vCenter=true&width=600&height=50&lines=Raditya+Hidayat;SOC+Analyst+L1+%7C+Blue+Team;Phishing+Triage+%26+Log+Analysis" alt="Raditya Hidayat">
   </picture>
 </p>
 
@@ -18,7 +18,7 @@
 
 ## About
 
-Informatics graduate building **test automation**, **full-stack web**, and **computer vision** systems. Clean page objects, configuration that lives outside the code, results that can be reproduced by someone else.
+Informatics graduate targeting **SOC Analyst L1** (blue team). Hands-on with phishing triage, log analysis, and network forensics through **SOC Simulator labs** and **CyberDefenders**. Background in QA automation: clean page objects, configuration outside the code, results that can be reproduced by someone else.
 
 ---
 
@@ -26,6 +26,16 @@ Informatics graduate building **test automation**, **full-stack web**, and **com
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=csharp,dotnet,python,pytorch,ts,js,nextjs,tailwind,supabase,solidity,docker,git,github,linux,vercel,bash&perline=8&theme=dark">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Splunk-000000?logo=splunk&style=flat-square" alt="Splunk">
+  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=flat-square" alt="Sysmon">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&style=flat-square" alt="Wireshark">
+  <img src="https://img.shields.io/badge/NetworkMiner-4B8BBE?style=flat-square" alt="NetworkMiner">
+  <img src="https://img.shields.io/badge/Brim-2F80ED?style=flat-square" alt="Brim">
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-9E1B32?style=flat-square" alt="MITRE ATT&CK">
+  <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square" alt="VirusTotal">
 </p>
 
 ---
@@ -66,8 +76,25 @@ Informatics graduate building **test automation**, **full-stack web**, and **com
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" width="100%" align="center">
+      <h3 align="center">soc-labs</h3>
+      <p align="center">
+        <a href="https://github.com/Radhdyt/soc-labs" title="soc-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Radhdyt/Radhdyt/main/profile/pin-soclabs-dark.svg"><img src="https://raw.githubusercontent.com/Radhdyt/Radhdyt/main/profile/pin-soclabs-light.svg" width="70%" alt="soc-labs"></picture></a>
+        <br><sub>SOC Simulator &amp; CyberDefenders writeups &middot; phishing triage, log and PCAP analysis</sub>
+      </p>
+    </td>
+  </tr>
 </table>
 </div>
+
+---
+
+## Security Practice
+
+- **SOC Simulator labs**: Introduction to Phishing (5/5 alerts) and Phishing Unfolding (36/36 alerts: 15 TP, 21 FP), covering email phishing, firewall logs, Sysmon and PowerShell events, host timeline, DNS exfiltration, MITRE ATT&CK mapping, TP/FP classification, and escalation reports.
+- **CyberDefenders**: JetBrains network forensics lab (TeamCity compromise PCAP, 9/9 questions): attacker and server IP identification, brute force traffic, CVE-2024-27198 authentication bypass, rogue admin account, webshell upload via `/admin/pluginUpload.html`, and command execution.
+- **Tools**: Splunk, Wireshark, NetworkMiner, Brim, Sysmon, VirusTotal, urlscan.io, AbuseIPDB.
 
 ---
 
@@ -102,6 +129,13 @@ Informatics graduate building **test automation**, **full-stack web**, and **com
 
 <details>
 <summary>Project details</summary>
+
+### [SOC Labs](https://github.com/Radhdyt/soc-labs)
+`SOC` `Splunk` `Wireshark` `Sysmon` `MITRE ATT&CK`
+
+Writeups and notes from SOC Simulator labs and CyberDefenders challenges: phishing
+triage, alert classification (TP/FP), log analysis, network forensics, case reports,
+and escalation notes.
 
 ### [Semantic Segmentation](https://github.com/Radhdyt/land-cover-segmentation)
 `Python` `PyTorch` `U-Net`
@@ -165,9 +199,9 @@ Selenoid REST API.
 ---
 
 <p align="center">
-  <sub><code>dotnet test</code> &middot; <code>wait for element</code> &middot; <code>select * from logs</code></sub>
+  <sub><code>splunk search</code> &middot; <code>wireshark tcp.port</code> &middot; <code>dotnet test</code></sub>
 </p>
 
 <p align="center">
-  <sub>Open to internship and junior roles in QA automation, backend, and full-stack development. Also building foundations in networking and security, with coursework in Computer Networks and Cybersecurity alongside hands-on Cisco configuration practice.</sub>
+  <sub>Open to entry-level SOC Analyst / Security Analyst roles (WFO Jakarta). Hands-on with alert triage, phishing analysis, and network forensics; QA automation background in C#, Selenium, and NUnit.</sub>
 </p>
